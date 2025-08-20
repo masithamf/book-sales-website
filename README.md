@@ -1,20 +1,20 @@
-# Website tokobuku sederhana berbasis PHP Native dan MySQL.
+# Simple Website for Book Sales using PHP Native and MySQL.
 
 ***
 
 
-## Berikut fitur dari web ini :
-1. Dua akses user (Kasir dan Admin)
-2. Input, Edit, Delete Data dan Export laporan ke PDF
-3. Keranjang belanja untuk Kasir.
-4. Menghitung total harga dan barang.
-5. Cetak laporan penjualan pada periode tertentu.
+## Website Features :
+1.Two user access levels (Cashier and Admin).
+2. Input, Edit, Delete Data, and export reports to PDF.
+3. Shopping cart for Cashiers.
+4. Calculate total price and quantity of items.
+5. Print sales reports for a specific period.
 
-> Website ini bebas digunakan dan terbuka bagi siapapun yang ingin berkontribusi dalam pengembangan website ini.
 
-## Panduan instalasi:
-1. Download filenya dengan cara pilih icon download dan Download Zip.
-2. Ekstrak file ke folder htdocs.
-3. Buat database bernama 'db_webkasir' tanpa tanda petik.
-4. pilih database db_webkasir lalu import file db_webkasir.sql.
-5. Buka browser lalu ketik localhost/webkasir.
+
+## Installation Guide :
+1. Download the file by selecting the download icon and choosing "Download ZIP".
+2. Extract the file to your htdocs folder.
+3. Create a database named db_webkasir.
+4. Select the db_webkasir database, then import the db_webkasir.sql file.
+5. Open your browser and type localhost/webkasir.
