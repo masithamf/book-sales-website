@@ -4,7 +4,7 @@
 
 
 ## Website Features :
-1.Two user access levels (Cashier and Admin).
+1. Two user access levels (Cashier and Admin).
 2. Input, Edit, Delete Data, and export reports to PDF.
 3. Shopping cart for Cashiers.
 4. Calculate total price and quantity of items.
